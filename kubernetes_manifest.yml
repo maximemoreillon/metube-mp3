@@ -45,11 +45,17 @@ metadata:
 spec:
   hostnames:
     - metube-mp3.home.maximemoreillon.com
+    - metube-mp3.private.maximemoreillon.com
+    - metube-mp3.tailnet.maximemoreillon.com
+    - metube-mp3.talos.tailnet.maximemoreillon.com
   parentRefs:
     - group: gateway.networking.k8s.io
       kind: Gateway
       name: eg
       namespace: envoy-gateway-system
+      # LAN, WireGuard and Tailscale only. HTTPS only: the OIDC login (envoy-oidc
+      # policy in homelab-k8s) needs it.
+      sectionName: private
   rules:
     - backendRefs:
         - kind: Service
