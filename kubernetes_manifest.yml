@@ -46,8 +46,6 @@ spec:
   hostnames:
     - metube-mp3.home.maximemoreillon.com
     - metube-mp3.private.maximemoreillon.com
-    - metube-mp3.tailnet.maximemoreillon.com
-    - metube-mp3.talos.tailnet.maximemoreillon.com
   parentRefs:
     - group: gateway.networking.k8s.io
       kind: Gateway
