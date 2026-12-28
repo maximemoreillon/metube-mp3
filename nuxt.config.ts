@@ -4,6 +4,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       title: "MeTube MP3",
+      link: [
+        { rel: "icon", href: "/favicon.ico", sizes: "any" },
+        { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      ],
     },
   },
   css: ["~/assets/css/tailwind.css"],
